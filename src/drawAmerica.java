@@ -18,7 +18,7 @@ public class drawAmerica extends JFrame {
 	        this.allYCoordinates = allYCoordinates;
 	        this.allPopulations = allPopulations;
 
-	        //creates frame to draw america
+	        //creates frame to draw americas
 	        setTitle("Draw America");
 	        setSize(2000, 800); 
 	        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
