@@ -18,8 +18,8 @@
 
 ---
 
-| Feature | Description |
-|---|---|
+| Feature | 
+|---|
 | **Draws the whole U.S.** county coordinates by polygons |
 | **Population heat map**: (min–max normalized) |
 | **Look up population** by county FIPS code, by `state` + `county` name, or by state |
