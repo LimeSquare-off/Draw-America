@@ -112,5 +112,3 @@ Press 0  →  Exit
 - **Plain-text data**: county polygons, FIPS tables
 
 ---
-
-<p align="center">Made with ☕ and a lot of polygons.</p>
