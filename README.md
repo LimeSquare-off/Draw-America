@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk&logoColor=white" alt="Java">
   <img src="https://img.shields.io/badge/GUI-Swing%20%2F%20AWT-blue" alt="Swing">
   <img src="https://img.shields.io/badge/Counties-3%2C000%2B-8A8AEE" alt="Counties">
-  <img src="https://img.shields.io/badge/Course-CS324E-bf5700" alt="CS324E">
+  <img src="https://img.shields.io/badge/Course-CS120-bf5700" alt="CS120">
 </p>
 
 <p align="center">
@@ -20,10 +20,10 @@
 
 ## Features
 
-**Draws the whole U.S.** county coordinates by polygons |
-**Population heat map**: (min–max normalized) |
-**Look up population** by county FIPS code, by `state` + `county` name, or by state |
-**Edit population** by FIPS or by `state` + `county`, saved straight back to the data file |
+| **Draws the whole U.S.** county coordinates by polygons |
+| **Population heat map**: (min–max normalized) |
+| **Look up population** by county FIPS code, by `state` + `county` name, or by state |
+| **Edit population** by FIPS or by `state` + `county`, saved straight back to the data file |
 
 ---
 
@@ -92,7 +92,7 @@ java loadPopulation
 
 ---
 
-## 💬 Console menu (`loadPopulation`)
+## Console menu (`loadPopulation`)
 
 ```
 Press 1  →  View population by county FIPS
