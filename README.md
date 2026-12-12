@@ -22,8 +22,8 @@ Features
 
 Draws the whole U.S = county coordinates by polygons
 Population heat map = (min–max normalized)
-Look up population = by county FIPS code, by `state` + `county` name, or by state
-Edit population = by FIPS or by `state` + `county`, saved straight back to the data file
+Look up population = by county FIPS code, by "state" + "county" name, or by state
+Edit population = by FIPS or by "state" + "county", saved straight back to the data file
 ```
 ---
 
